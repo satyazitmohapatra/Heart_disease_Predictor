@@ -90,6 +90,8 @@ def api_predict():
         return jsonify({'success': False, 'error': str(e)})
 
 if __name__ == '__main__':
+    import os
+    port = int(os.environ.get('PORT', 5000))
     print("Starting Heart Disease Prediction Web App...")
-    print("Open http://127.0.0.1:5000 in your browser")
-    app.run(debug=True)
+    print(f"Open http://127.0.0.1:{port} in your browser")
+    app.run(host='0.0.0.0', port=port, debug=False)
