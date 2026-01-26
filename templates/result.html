@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result - Heart Disease</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container result-page">
+        <header>
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <h1>Prediction Result</h1>
+            </div>
+        </header>
+
+        <div class="result-card {% if result.prediction == 'Presence' %}high-risk{% else %}low-risk{% endif %}">
+            <div class="result-icon">
+                {% if result.prediction == 'Presence' %}
+                <i class="fas fa-exclamation-triangle"></i>
+                {% else %}
+                <i class="fas fa-check-circle"></i>
+                {% endif %}
+            </div>
+            
+            <h2 class="result-title">{{ result.risk_level }}</h2>
+            
+            <p class="result-prediction">
+                Heart Disease: <strong>{{ result.prediction }}</strong>
+            </p>
+
+            <div class="probability-section">
+                <h3><i class="fas fa-chart-pie"></i> Probability Analysis</h3>
+                
+                <div class="probability-bars">
+                    <div class="prob-item">
+                        <div class="prob-label">
+                            <span><i class="fas fa-heart"></i> No Heart Disease</span>
+                            <span class="prob-value">{{ result.probability_absence }}%</span>
+                        </div>
+                        <div class="prob-bar">
+                            <div class="prob-fill absence" style="width: {{ result.probability_absence }}%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="prob-item">
+                        <div class="prob-label">
+                            <span><i class="fas fa-heart-broken"></i> Heart Disease Risk</span>
+                            <span class="prob-value">{{ result.probability_presence }}%</span>
+                        </div>
+                        <div class="prob-bar">
+                            <div class="prob-fill presence" style="width: {{ result.probability_presence }}%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recommendations">
+                <h3><i class="fas fa-clipboard-list"></i> Recommendations</h3>
+                {% if result.prediction == 'Presence' %}
+                <ul>
+                    <li><i class="fas fa-user-md"></i> Consult a cardiologist immediately</li>
+                    <li><i class="fas fa-vial"></i> Get comprehensive cardiac tests done</li>
+                    <li><i class="fas fa-apple-alt"></i> Follow a heart-healthy diet</li>
+                    <li><i class="fas fa-walking"></i> Engage in regular moderate exercise</li>
+                    <li><i class="fas fa-smoking-ban"></i> Avoid smoking and excessive alcohol</li>
+                    <li><i class="fas fa-pills"></i> Take medications as prescribed</li>
+                </ul>
+                {% else %}
+                <ul>
+                    <li><i class="fas fa-calendar-check"></i> Continue regular health check-ups</li>
+                    <li><i class="fas fa-salad"></i> Maintain a balanced diet</li>
+                    <li><i class="fas fa-dumbbell"></i> Stay physically active</li>
+                    <li><i class="fas fa-brain"></i> Manage stress effectively</li>
+                    <li><i class="fas fa-bed"></i> Get adequate sleep</li>
+                    <li><i class="fas fa-heartbeat"></i> Monitor blood pressure regularly</li>
+                </ul>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="result-actions">
+            <a href="/" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                New Prediction
+            </a>
+            <button onclick="window.print()" class="btn-print">
+                <i class="fas fa-print"></i>
+                Print Result
+            </button>
+        </div>
+
+        <footer>
+            <p><i class="fas fa-exclamation-circle"></i> <strong>Disclaimer:</strong> This is an AI-based prediction for educational purposes only.</p>
+            <p>Always consult qualified healthcare professionals for medical diagnosis and treatment.</p>
+        </footer>
+    </div>
+</body>
+</html>

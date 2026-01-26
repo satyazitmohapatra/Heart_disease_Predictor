@@ -1,0 +1,497 @@
+/* Heart Disease Prediction - Modern CSS Styling */
+
+:root {
+    --primary-color: #e74c3c;
+    --primary-dark: #c0392b;
+    --secondary-color: #3498db;
+    --success-color: #27ae60;
+    --warning-color: #f39c12;
+    --danger-color: #e74c3c;
+    --dark-color: #2c3e50;
+    --light-color: #ecf0f1;
+    --white: #ffffff;
+    --gray-100: #f8f9fa;
+    --gray-200: #e9ecef;
+    --gray-300: #dee2e6;
+    --gray-500: #adb5bd;
+    --gray-700: #495057;
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.15);
+    --border-radius: 12px;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: var(--dark-color);
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+}
+
+/* Header Styles */
+header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+    color: var(--white);
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.logo i {
+    font-size: 3rem;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.logo h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* Error Message */
+.error-message {
+    background: #fee;
+    border-left: 4px solid var(--danger-color);
+    padding: 15px 20px;
+    margin: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--danger-color);
+}
+
+/* Form Styles */
+.prediction-form {
+    padding: 30px;
+}
+
+.form-section {
+    margin-bottom: 30px;
+    background: var(--gray-100);
+    padding: 25px;
+    border-radius: var(--border-radius);
+}
+
+.form-section h2 {
+    font-size: 1.2rem;
+    color: var(--dark-color);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gray-300);
+}
+
+.form-section h2 i {
+    color: var(--primary-color);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--gray-700);
+    margin-bottom: 8px;
+}
+
+.form-group label i {
+    color: var(--secondary-color);
+    margin-right: 5px;
+    width: 20px;
+    text-align: center;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid var(--gray-300);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    transition: var(--transition);
+    background: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.form-group.focused label {
+    color: var(--secondary-color);
+}
+
+.form-group .hint {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--gray-500);
+    margin-top: 5px;
+}
+
+.form-group select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23495057' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 40px;
+}
+
+/* Buttons */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-predict,
+.btn-reset,
+.btn-back,
+.btn-print {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+}
+
+.btn-predict {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(231, 76, 60, 0.4);
+}
+
+.btn-predict:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.5);
+}
+
+.btn-reset {
+    background: var(--gray-200);
+    color: var(--gray-700);
+}
+
+.btn-reset:hover {
+    background: var(--gray-300);
+}
+
+/* Footer */
+footer {
+    background: var(--gray-100);
+    padding: 20px 30px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--gray-700);
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer i {
+    color: var(--warning-color);
+}
+
+/* Result Page Styles */
+.result-page header {
+    padding: 30px;
+}
+
+.result-card {
+    margin: 30px;
+    padding: 40px;
+    border-radius: var(--border-radius);
+    text-align: center;
+}
+
+.result-card.high-risk {
+    background: linear-gradient(135deg, #fff5f5 0%, #fed7d7 100%);
+    border: 2px solid var(--danger-color);
+}
+
+.result-card.low-risk {
+    background: linear-gradient(135deg, #f0fff4 0%, #c6f6d5 100%);
+    border: 2px solid var(--success-color);
+}
+
+.result-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.high-risk .result-icon {
+    color: var(--danger-color);
+}
+
+.low-risk .result-icon {
+    color: var(--success-color);
+}
+
+.result-title {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.high-risk .result-title {
+    color: var(--danger-color);
+}
+
+.low-risk .result-title {
+    color: var(--success-color);
+}
+
+.result-prediction {
+    font-size: 1.2rem;
+    color: var(--gray-700);
+    margin-bottom: 30px;
+}
+
+/* Probability Section */
+.probability-section {
+    background: var(--white);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    margin: 25px 0;
+    text-align: left;
+}
+
+.probability-section h3 {
+    font-size: 1.1rem;
+    color: var(--dark-color);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.probability-section h3 i {
+    color: var(--secondary-color);
+}
+
+.prob-item {
+    margin-bottom: 15px;
+}
+
+.prob-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.prob-value {
+    font-weight: 600;
+}
+
+.prob-bar {
+    height: 12px;
+    background: var(--gray-200);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.prob-fill {
+    height: 100%;
+    border-radius: 6px;
+    transition: width 1s ease;
+}
+
+.prob-fill.absence {
+    background: linear-gradient(90deg, var(--success-color), #2ecc71);
+}
+
+.prob-fill.presence {
+    background: linear-gradient(90deg, var(--danger-color), #e74c3c);
+}
+
+/* Recommendations */
+.recommendations {
+    background: var(--white);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    text-align: left;
+}
+
+.recommendations h3 {
+    font-size: 1.1rem;
+    color: var(--dark-color);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.recommendations h3 i {
+    color: var(--warning-color);
+}
+
+.recommendations ul {
+    list-style: none;
+}
+
+.recommendations li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--gray-200);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.recommendations li:last-child {
+    border-bottom: none;
+}
+
+.recommendations li i {
+    color: var(--secondary-color);
+    width: 20px;
+    text-align: center;
+}
+
+/* Result Actions */
+.result-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 0 30px 30px;
+    flex-wrap: wrap;
+}
+
+.btn-back {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, #2980b9 100%);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.4);
+}
+
+.btn-back:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(52, 152, 219, 0.5);
+}
+
+.btn-print {
+    background: var(--gray-200);
+    color: var(--gray-700);
+}
+
+.btn-print:hover {
+    background: var(--gray-300);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+    
+    .logo i {
+        font-size: 2rem;
+    }
+    
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .prediction-form {
+        padding: 20px;
+    }
+    
+    .form-section {
+        padding: 20px;
+    }
+    
+    .btn-predict,
+    .btn-reset {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .result-card {
+        margin: 20px;
+        padding: 25px;
+    }
+    
+    .result-icon {
+        font-size: 3rem;
+    }
+    
+    .result-title {
+        font-size: 1.5rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+    
+    .container {
+        box-shadow: none;
+    }
+    
+    .result-actions,
+    .btn-print {
+        display: none;
+    }
+}
