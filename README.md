@@ -1,6 +1,35 @@
-# Heart Disease Prediction Web Application
+<div align="center">
 
-A modern, AI-powered web application that predicts the likelihood of heart disease based on clinical parameters.
+# ❤️ Heart Disease Prediction
+
+### AI-Powered Health Risk Assessment System
+
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Flask](https://img.shields.io/badge/Flask-3.1-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.8-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Accuracy-80%25-success?style=flat-square" alt="Model Accuracy">
+  <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square" alt="Status">
+  <img src="https://img.shields.io/badge/Deployed-Render-blueviolet?style=flat-square" alt="Deployed on Render">
+</p>
+
+**🔬 Predict heart disease risk using Machine Learning with 13 clinical parameters**
+
+[🚀 Live Demo](https://heart-disease-predictor.onrender.com) • [📖 Documentation](#-installation) • [🐛 Report Bug](https://github.com/satyajit-hobbies08/Heart_disease_Predictor/issues)
+
+---
+
+</div>
+
+## 🎯 About The Project
+
+A modern, production-ready web application that leverages **Machine Learning** to predict the likelihood of heart disease based on clinical parameters. Built with Flask, styled with modern CSS, and powered by a Random Forest classifier.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="line" width="100%">
+</div>
 
 ## 🚀 Features
 
@@ -115,15 +144,38 @@ Heart_Disease_Prediction Model/
 
 ## 📊 Model Performance
 
-- **Algorithm**: Random Forest Classifier
-- **Accuracy**: ~80%
-- **Training Data**: 216 samples
-- **Test Data**: 54 samples
+| Metric | Value |
+|--------|-------|
+| 🎯 **Algorithm** | Random Forest Classifier |
+| 📈 **Accuracy** | ~80% |
+| 📚 **Training Data** | 216 samples |
+| 🧪 **Test Data** | 54 samples |
+| 🔢 **Features** | 13 clinical parameters |
 
 ## ⚠️ Disclaimer
 
-This application is for **educational purposes only**. It should not be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult qualified healthcare professionals for medical decisions.
+> **Note:** This application is for **educational purposes only**. It should not be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult qualified healthcare professionals for medical decisions.
 
-## 📝 License
+---
 
-This project is open-source and available for educational purposes.
+<div align="center">
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+
+## 👨‍💻 Author
+
+**Satyajit**
+
+[![GitHub](https://img.shields.io/badge/GitHub-satyajit--hobbies08-181717?style=for-the-badge&logo=github)](https://github.com/satyajit-hobbies08)
+
+---
+
+### ⭐ Star this repo if you found it helpful!
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="line" width="100%">
+
+**Made with ❤️ and Python**
+
+</div>
